@@ -13,8 +13,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Vertex Design System",
-  description: "A unified design language for Vertex learning platform.",
+  title: "Vertex | Intelligent Learning",
+  description: "Find the exact lessons you need across all your courses.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
