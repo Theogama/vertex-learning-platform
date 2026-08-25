@@ -1,3 +1,5 @@
+import { Show, SignInButton, SignUpButton, UserButton } from "@clerk/nextjs";
+
 const courses = [
   {
     mark: "N",
@@ -51,7 +53,17 @@ export default function Home() {
         </nav>
         <div className="header-actions">
           <button className="icon-button" type="button" aria-label="Notifications"><span className="bell" aria-hidden="true">♧</span></button>
-          <button className="avatar" type="button" aria-label="Open profile">V</button>
+          <Show when="signed-out">
+            <SignInButton mode="modal">
+              <button className="auth-button auth-button-secondary" type="button">Sign in</button>
+            </SignInButton>
+            <SignUpButton mode="modal">
+              <button className="auth-button auth-button-primary" type="button">Sign up</button>
+            </SignUpButton>
+          </Show>
+          <Show when="signed-in">
+            <UserButton />
+          </Show>
         </div>
       </header>
 

@@ -40,6 +40,9 @@ a { color: inherit; text-decoration: none; }
 .header-actions { display: flex; align-items: center; gap: 25px; margin-left: auto; }
 .icon-button { display: grid; place-items: center; width: 30px; height: 35px; border: 0; background: transparent; cursor: pointer; }
 .bell { display: block; color: #202329; font-size: 27px; transform: rotate(180deg); }
+.auth-button { padding: 10px 14px; border: 1px solid var(--card-line); border-radius: 7px; font-size: 14px; cursor: pointer; }
+.auth-button-secondary { color: var(--ink); background: transparent; }
+.auth-button-primary { border-color: var(--orange); color: #fff; background: var(--orange); }
 .avatar { width: 50px; height: 50px; border: 0; border-radius: 50%; background: #dfd7d0; color: #fff; font-size: 21px; font-weight: 600; box-shadow: inset 10px 2px 0 rgba(255, 255, 255, .28); cursor: pointer; }
 button:focus-visible, a:focus-visible { outline: 3px solid rgba(237, 104, 71, .35); outline-offset: 4px; }
 
@@ -87,7 +90,7 @@ kbd { padding: 10px 13px; border: 1px solid var(--line); border-radius: 7px; col
 @media (max-width: 800px) {
   .site-shell { width: 100%; border: 0; }
   .site-header { height: 78px; gap: 25px; padding: 0 22px; }
-  .brand { font-size: 20px; }.vertex-mark { font-size: 29px; }.main-nav { gap: 18px; font-size: 14px; }.header-actions { gap: 10px; }.avatar { width: 40px; height: 40px; }
+  .brand { font-size: 20px; }.vertex-mark { font-size: 29px; }.main-nav { gap: 18px; font-size: 14px; }.header-actions { gap: 10px; }.avatar { width: 40px; height: 40px; }.auth-button { padding: 8px 10px; font-size: 12px; }
   .hero { min-height: auto; padding: 50px 20px 40px; }.hero h1 { font-size: clamp(42px, 9vw, 58px); letter-spacing: -1.5px; }.hero p { font-size: 17px; }.search-field { height: 70px; margin-top: 33px; }.search-field > span:not(.search-icon) { font-size: 16px; }kbd { font-size: 14px; padding: 8px; }
   .courses-section { padding: 40px 22px; }.course-grid { grid-template-columns: 1fr; }.course-card { min-height: 320px; }.weekly-callout { padding: 30px 22px 18px; gap: 12px; }.weekly-callout p { font-size: 14px; }.weekly-callout p span { margin-right: 7px; }.steps { height: 110px; }
 }
